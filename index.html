@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SocialVibe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">  <img src="Navigation (1).jpg" alt="icon">
+SocialVibe</div>
+  <div class="nav-links">
+    <a href="index.html" id="homeBtn"> <img src="icon2.png" alt="icon">Home</a>
+    <a href="login.html" id="loginBtn">Login</a>
+    <a href="register.html" id="signupBtn">Sign Up</a>
+
+    <!-- Notifications -->
+    <div class="notification">
+      <img src="Button.png" alt="Notifications" class="icon">
+      <span class="badge" id="notifCount">3</span>
+    </div>
+
+    <!-- Profile -->
+    
+<img
+  class="profile-pic"
+  src="default.png"
+  onclick="window.location.href='profile.html'"
+  style="cursor:pointer"
+/>
+
+    <button id="logoutBtn" onclick="logout()"><img src="Icon.png" alt="icon">Logout</button>
+  </div>
+</nav>
+
+
+
+<div class="new-post">
+  <div class="new-post-header">
+    <img src="Image (User).jpg" class="new-post-avatar">
+    <textarea id="postBody" placeholder="What's on your mind?"></textarea>
+  </div>
+
+  <div class="new-post-footer">
+    <label class="add-image">
+      <input type="file" id="image" accept="image/*" hidden>
+      📷 Add image
+    </label>
+
+    <button id="addPostBtn">Post <img src="Icon4.png" alt="icon"></button>
+  </div>
+</div>
+<div class="posts-container" id="postsContainer"></div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
